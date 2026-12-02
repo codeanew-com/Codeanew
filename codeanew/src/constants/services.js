@@ -16,6 +16,33 @@ import {
 
 export const pillars = [
 	{
+		icon: faLightbulb,
+		title: "Digital Transformation",
+		desc: "We take businesses still running on spreadsheets and paper and move them fully into the digital age.",
+		services: [
+			{
+				icon: faMicrochip,
+				title: "AI, ML & Automation",
+				desc: "Practical AI and machine learning that save you time and help you make better decisions.",
+			},
+      {
+        icon: faArrowsRotate,
+				title: "Business Digitization",
+				desc: "Replace manual processes with smart digital systems.",
+			},
+			{
+        icon: faGears,
+				title: "CRM & ERP Implementation",
+				desc: "The right system, configured for how you actually work.",
+			},
+      {
+        icon: faHeadset,
+        title: "Support & Maintenance",
+        desc: "We stay with you after launch — fixing issues, adding features, and keeping your systems running smoothly.",
+      },
+		],
+	},
+	{
 		icon: faCode,
 		title: "Custom Software Development",
 		desc: "From your first website to a full enterprise platform — we design and build everything your business needs to operate and grow digitally.",
@@ -57,33 +84,6 @@ export const pillars = [
 				title: "Business Email Services",
 				desc: "Microsoft Exchange and Google Workspace, done right.",
 			},
-		],
-	},
-	{
-		icon: faLightbulb,
-		title: "Digital Transformation",
-		desc: "We take businesses still running on spreadsheets and paper and move them fully into the digital age.",
-		services: [
-      {
-        icon: faArrowsRotate,
-				title: "Business Digitization",
-				desc: "Replace manual processes with smart digital systems.",
-			},
-			{
-        icon: faGears,
-				title: "CRM & ERP Implementation",
-				desc: "The right system, configured for how you actually work.",
-			},
-			{
-				icon: faMicrochip,
-				title: "AI, ML & Automation",
-				desc: "Practical AI and machine learning that save you time and help you make better decisions.",
-			},
-      {
-        icon: faHeadset,
-        title: "Support & Maintenance",
-        desc: "We stay with you after launch — fixing issues, adding features, and keeping your systems running smoothly.",
-      },
 		],
 	},
 ];
