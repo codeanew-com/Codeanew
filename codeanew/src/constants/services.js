@@ -11,6 +11,7 @@ import {
 	faArrowsRotate,
 	faGears,
   faHeadset,
+	faMicrochip,
 } from "@fortawesome/free-solid-svg-icons";
 
 export const pillars = [
@@ -73,6 +74,11 @@ export const pillars = [
 				title: "CRM & ERP Implementation",
 				desc: "The right system, configured for how you actually work.",
 			},
+			{
+				icon: faMicrochip,
+				title: "AI, ML & Automation",
+				desc: "Practical AI and machine learning that save you time and help you make better decisions.",
+			},
       {
         icon: faHeadset,
         title: "Support & Maintenance",
@@ -92,5 +98,6 @@ export const serviceOptions = [
   "Support & Maintenance",
 	"Business Digitization",
 	"CRM & ERP Implementation",
+	"AI, ML & Automation",
 	"Other",
 ];
