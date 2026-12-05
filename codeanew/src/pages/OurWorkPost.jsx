@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from "react";
-import { useParams, Link, Navigate } from "react-router";
+import { useParams, Link } from "react-router";
+import NotFound from "./NotFound";
 import { getProject, getProjects } from "../api/services/projects";
 import { getImageUrl } from "../api/helpers";
 import SEO from "../components/SEO";
@@ -36,7 +37,7 @@ const OurWorkPost = () => {
     </div>
   );
 
-  if (notFound) return <Navigate to="/our-work" replace />;
+  if (notFound) return <NotFound />;
 
   // Only allow http(s) links so a bad CMS value can't inject javascript: URLs
   let liveUrl = null;
