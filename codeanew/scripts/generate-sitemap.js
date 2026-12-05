@@ -2,6 +2,7 @@ import axios from "axios";
 import fs from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
+import { serviceDetails } from "../src/constants/serviceDetails.js";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -72,6 +73,15 @@ const staticPages = [
   },
 ];
 
+// One page per service — content lives in src/constants/serviceDetails.js
+const servicePages = serviceDetails.map((s) => ({
+  url: `/services/${s.slug}`,
+  lastmod: today,
+  changefreq: "monthly",
+  priority: "0.8",
+  comment: `Service: ${s.title}`,
+}));
+
 const formatUrl = ({ url, lastmod, changefreq, priority, comment }) => `
   <!-- ${comment} -->
   <url>
@@ -107,7 +117,7 @@ const generate = async () => {
     const projects = projectRes.data.data || [];
     console.log(`  ✓ Found ${projects.length} projects`);
 
-    const staticUrls = staticPages.map(formatUrl);
+    const staticUrls = [...staticPages, ...servicePages].map(formatUrl);
 
     const blogUrls = blogs.map((post) => `
   <!-- Blog: ${post.slug} -->

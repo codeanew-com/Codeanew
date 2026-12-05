@@ -1,7 +1,7 @@
 import React from "react";
 import MainLayout from "../components/layout/MainLayout";
 import {
-  Home, About, OurProcess, Contact, Services, Privacy,
+  Home, About, OurProcess, Contact, Services, ServiceDetail, Privacy,
   Blog, BlogPost, OurWork, OurWorkPost,
 } from "../pages";
 
@@ -14,6 +14,7 @@ export const publicRoutes = [
       { path: "/our-process",    element: <OurProcess /> },
       { path: "/contact-us",     element: <Contact /> },
       { path: "/services",       element: <Services /> },
+      { path: "/services/:slug", element: <ServiceDetail /> },
       { path: "/privacy",        element: <Privacy /> },
       { path: "/blog",           element: <Blog /> },
       { path: "/blog/:slug",     element: <BlogPost /> },
