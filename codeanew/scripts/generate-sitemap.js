@@ -3,6 +3,7 @@ import fs from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
 import { serviceDetails } from "../src/constants/serviceDetails.js";
+import { company } from "../src/constants/company.js";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -11,6 +12,7 @@ const DIRECTUS_URL = process.env.VITE_DIRECTUS_URL
   || "http://localhost:8055";
 const SITE_URL = "https://codeanew.com";
 const OUTPUT = path.resolve(__dirname, "../public/sitemap.xml");
+const LLMS_OUTPUT = path.resolve(__dirname, "../public/llms.txt");
 
 const today = new Date().toISOString().split("T")[0];
 
@@ -91,6 +93,52 @@ const formatUrl = ({ url, lastmod, changefreq, priority, comment }) => `
     <priority>${priority}</priority>
   </url>`;
 
+// Keeps each llms.txt line on one line and trims long text
+const oneLine = (text = "", max = 200) => {
+  const clean = String(text).replace(/\s+/g, " ").trim();
+  return clean.length > max ? `${clean.slice(0, max - 1).trim()}…` : clean;
+};
+
+const buildLlmsTxt = ({ blogs, projects }) => {
+  const link = (title, url, desc) =>
+    `- [${oneLine(title, 120)}](${SITE_URL}${url})${desc ? `: ${oneLine(desc)}` : ""}`;
+
+  return `# codeanew
+
+> codeanew (Codeanew Technologies) is a software development company based in Dubai, UAE. We build custom web applications, mobile apps, e-commerce stores, CRM/ERP systems, cloud infrastructure and AI automation for businesses in the UAE and beyond.
+
+- Location: Dubai, UAE
+- Email: ${company.email}
+- Phone: ${company.phone}
+- Website: ${SITE_URL}
+
+## Company
+
+${link("Home", "/", "Overview of codeanew and what we offer")}
+${link("About", "/about", "Who we are and how we work")}
+${link("Our Process", "/our-process", "How we deliver projects, from discovery to launch and support")}
+${link("Services", "/services", "All services, grouped into Digital Transformation, Custom Software Development, and Cloud & Infrastructure")}
+${link("Contact", "/contact-us", "Request a free consultation or project quote")}
+
+## Services
+
+${serviceDetails.map((s) => link(s.title, `/services/${s.slug}`, s.seoDescription)).join("\n")}
+
+## Our Work
+
+${projects.map((p) => link(p.title || p.slug, `/our-work/${p.slug}`, p.short)).join("\n") || "- No published projects yet"}
+
+## Blog
+
+${blogs.map((b) => link(b.title || b.slug, `/blog/${b.slug}`, b.excerpt)).join("\n") || "- No published posts yet"}
+
+## Optional
+
+${link("Privacy Policy", "/privacy")}
+${link("Sitemap", "/sitemap.xml")}
+`;
+};
+
 const generate = async () => {
   console.log("\n🗺  Generating sitemap...\n");
 
@@ -99,7 +147,7 @@ const generate = async () => {
     const blogRes = await axios.get(`${DIRECTUS_URL}/items/blog_posts`, {
       params: {
         filter: { status: { _eq: "published" } },
-        fields: ["slug", "date_updated", "date_created"],
+        fields: ["slug", "title", "excerpt", "date_updated", "date_created"],
         sort: ["-date_created"],
       },
     });
@@ -110,7 +158,7 @@ const generate = async () => {
     const projectRes = await axios.get(`${DIRECTUS_URL}/items/projects`, {
       params: {
         filter: { status: { _eq: "published" } },
-        fields: ["slug", "date_created"],
+        fields: ["slug", "title", "short", "date_created"],
         sort: ["-date_created"],
       },
     });
@@ -182,6 +230,10 @@ const generate = async () => {
 
     fs.mkdirSync(path.dirname(OUTPUT), { recursive: true });
     fs.writeFileSync(OUTPUT, xml, "utf-8");
+
+    // ── llms.txt — a plain-text summary of the site for AI tools ──
+    fs.writeFileSync(LLMS_OUTPUT, buildLlmsTxt({ blogs, projects }), "utf-8");
+    console.log(`  ✓ llms.txt saved to ${LLMS_OUTPUT}`);
 
     console.log(`\n✅ Sitemap generated successfully`);
     console.log(`   Total URLs : ${totalUrls}`);

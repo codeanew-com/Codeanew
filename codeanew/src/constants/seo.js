@@ -15,7 +15,7 @@ export const pageSEO = {
       "codeanew builds custom web applications, mobile apps, and enterprise software solutions for businesses across the UAE and beyond. Code Beyond Limits.",
   },
   about: {
-    title: "About codeanew — Software Development Team in Sharjah, UAE",
+    title: "About codeanew — Software Development Team in Dubai, UAE",
     description:
       "Meet the codeanew team — a passionate group of developers, designers, and strategists building digital products that solve real business problems.",
   },
@@ -42,7 +42,7 @@ export const pageSEO = {
   contact: {
     title: "Contact codeanew — Get a Free Project Quote",
     description:
-      "Ready to start your project? Contact codeanew for a free consultation. Reach us in Sharjah, UAE, or send a message and we'll get back to you quickly.",
+      "Ready to start your project? Contact codeanew for a free consultation. Reach us in Dubai, UAE, or send a message and we'll get back to you quickly.",
   },
   privacy: {
     title: "Privacy Policy | codeanew",

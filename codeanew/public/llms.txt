@@ -1,0 +1,54 @@
+# codeanew
+
+> codeanew (Codeanew Technologies) is a software development company based in Dubai, UAE. We build custom web applications, mobile apps, e-commerce stores, CRM/ERP systems, cloud infrastructure and AI automation for businesses in the UAE and beyond.
+
+- Location: Dubai, UAE
+- Email: info@codeanew.com
+- Phone: +971 50 426 4650
+- Website: https://codeanew.com
+
+## Company
+
+- [Home](https://codeanew.com/): Overview of codeanew and what we offer
+- [About](https://codeanew.com/about): Who we are and how we work
+- [Our Process](https://codeanew.com/our-process): How we deliver projects, from discovery to launch and support
+- [Services](https://codeanew.com/services): All services, grouped into Digital Transformation, Custom Software Development, and Cloud & Infrastructure
+- [Contact](https://codeanew.com/contact-us): Request a free consultation or project quote
+
+## Services
+
+- [AI, ML & Automation](https://codeanew.com/services/ai-ml-automation): Practical AI, machine learning and workflow automation for UAE businesses. Chatbots, document processing, forecasting and automated workflows that save time.
+- [Business Digitization](https://codeanew.com/services/business-digitization): Move your business off paper and spreadsheets. codeanew replaces manual processes with simple digital systems for UAE SMEs — forms, approvals, records and reports.
+- [CRM & ERP Implementation](https://codeanew.com/services/crm-erp-implementation): CRM and ERP setup for UAE businesses — ERPNext, HubSpot, Zoho and custom systems. Configured for how you work, with data migration, training and support.
+- [Support & Maintenance](https://codeanew.com/services/support-maintenance): Ongoing support and maintenance for websites, apps and business systems in the UAE. Bug fixes, updates, security, backups and new features from one reliable team.
+- [Web Development](https://codeanew.com/services/web-development): Custom website and web application development in Dubai and the UAE. Fast, secure, SEO-ready websites, portals and web apps built with React and modern tools.
+- [Mobile App Development](https://codeanew.com/services/mobile-app-development): iOS and Android app development in Dubai and the UAE. Native and cross-platform mobile apps for customers and staff, from design to App Store launch.
+- [E-commerce](https://codeanew.com/services/ecommerce): E-commerce store development in Dubai and the UAE — Shopify and custom online stores with local payment gateways, delivery integration and conversion-focused design.
+- [UI/UX Design](https://codeanew.com/services/ui-ux-design): UI/UX design for websites, web apps and mobile apps in the UAE. User research, wireframes, prototypes and clean interfaces people enjoy using.
+- [Cloud Hosting & DevOps](https://codeanew.com/services/cloud-hosting-devops): Managed cloud hosting and DevOps for UAE businesses. Secure servers, automatic deployments, backups, monitoring and infrastructure that scales with your growth.
+- [Business Email Services](https://codeanew.com/services/business-email-services): Professional business email for UAE companies. Microsoft 365 / Exchange and Google Workspace setup, migration, security (SPF, DKIM, DMARC) and support.
+
+## Our Work
+
+- [Inboxia — AI WhatsApp Receptionist SaaS](https://codeanew.com/our-work/inboxia): An AI-powered WhatsApp receptionist that automates customer replies, captures leads, manages conversations, and helps businesses handle enquiries around the clock.
+- [Bon Al Khaleej — Arabic Coffee E-commerce Store](https://codeanew.com/our-work/bon-al-khaleej): A bilingual e-commerce store for traditional Arabic coffee, tea, spices, and pantry products, with WooCommerce, UAE shipping, and streamlined checkout.
+- [Byond Cncepts L.L.C — Microsoft 365 & IT Infrastructure](https://codeanew.com/our-work/byond-cncepts): Migration from traditional cPanel email hosting to Microsoft 365 Business Standard, with ongoing administration of Exchange Online and device management through Microsoft Intune.
+- [Adiuvat Group — Corporate Website & Brand Positioning](https://codeanew.com/our-work/adiuvat-group): A refined corporate website for a Dubai-based operating house focused on strategic advisory, market entry, and execution for brands and investors.
+- [BLK CAB® — Coffee Brand Website & Interactive Game](https://codeanew.com/our-work/blkcab): A bold digital experience for a London coffee and matcha brand, combining brand storytelling, interactive menus, location information, and a custom Pac-Man-style browser game.
+- [Yalla Luggage — Door-to-Door Luggage Shipping](https://codeanew.com/our-work/yalla-luggage): A luggage shipping website for customers sending bags and personal belongings from the UAE, featuring service pages, location information, and quote request forms.
+- [Yalla Shipping — International Shipping Website](https://codeanew.com/our-work/yalla-shipping): A modern shipping website for UAE businesses and individuals, featuring freight services, location pages, and quote request forms.
+- [Yalla Courier — Shipping Management Platform](https://codeanew.com/our-work/yalla-courier): A modern shipment management platform with simplified booking, customer dashboards, and a redesigned admin panel for managing orders, pricing, and business enquiries.
+- [Blue Dart Logistics & Freight Forwarding](https://codeanew.com/our-work/bluedart-uae): Modern logistics and freight forwarding website with international shipping services, quote requests, and customer inquiry management.
+
+## Blog
+
+- [Custom CRM vs Off-the-Shelf Software: What UAE Companies Get Wrong](https://codeanew.com/blog/custom-crm-vs-off-the-shelf-uae): Salesforce or a custom CRM built for your exact workflow? Most UAE businesses get this decision wrong — and pay for it for years. This guide shows how to make the right call based on your growth stag…
+- [Digital Transformation for UAE SMEs: A Practical Roadmap (Not Corporate Jargon)](https://codeanew.com/blog/digital-transformation-uae-sme-guide): Digital transformation doesn't require a big consultancy or a seven-figure budget. This practical roadmap for UAE SMEs covers where to start, what to prioritize, and the mistakes that stall most busi…
+- [App Development Cost in Dubai: Honest Pricing Guide for 2026](https://codeanew.com/blog/app-development-cost-dubai-2026): Get transparent pricing for app development in Dubai. From MVP to enterprise mobile apps — real cost ranges, what drives price up or down, and how to stretch your budget further.
+- [React vs Next.js for UAE Businesses: Which Framework Should You Build On?](https://codeanew.com/blog/react-vs-nextjs-uae-businesses): Trying to decide between React and Next.js for your next web project? This breakdown cuts through the technical noise so UAE business owners and CTOs can make a confident, informed decision.
+- [Custom Software Development in UAE: What Every Business Should Know Before Signing](https://codeanew.com/blog/custom-software-development-uae): Thinking about custom software for your UAE business? This guide covers what to expect from a development partner, realistic timelines, costs, and the contract clauses that protect you before you sig…
+
+## Optional
+
+- [Privacy Policy](https://codeanew.com/privacy)
+- [Sitemap](https://codeanew.com/sitemap.xml)
