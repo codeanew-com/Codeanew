@@ -5,7 +5,7 @@ export const company = {
   phoneHref: "tel:+971504264650",
   email: "info@codeanew.com",
   emailHref: "mailto:info@codeanew.com",
-  address: "SPC Free Zone Sharjah, UAE",
+  address: "Dubai, UAE",
   website: "https://codeanew.com",
   instagram: "https://www.instagram.com/codeanew/",
   linkedin: "https://www.linkedin.com/company/codeanew/about/",
