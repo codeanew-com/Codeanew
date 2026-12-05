@@ -33,7 +33,7 @@ const PrivacyPolicy = () => {
           </p>
 
           <p className="mb-8 text-muted leading-relaxed">
-            Welcome to codeanew, based in Sharjah, UAE. We value your privacy
+            Welcome to codeanew, based in Dubai, UAE. We value your privacy
             and are committed to protecting your personal data. This Privacy
             Policy explains how we collect, use, and protect your information
             when you use our website or services.
