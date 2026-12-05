@@ -40,8 +40,12 @@ const ServicesGrid = ({ isHomePage = false }) => {
           </p>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-            {pillars[active].services.map(({ icon, title, desc }) => (
-              <div key={title} className="feature-card">
+            {pillars[active].services.map(({ icon, title, desc, slug }) => (
+              <Link
+                key={title}
+                to={`/services/${slug}`}
+                className="feature-card group no-underline"
+              >
                 <div className="w-16 h-16 rounded-full bg-amber-50 flex items-center justify-center mb-1">
                   <FontAwesomeIcon
                     icon={icon}
@@ -51,7 +55,10 @@ const ServicesGrid = ({ isHomePage = false }) => {
                 </div>
                 <h3>{title}</h3>
                 <p>{desc}</p>
-              </div>
+                <span className="mt-auto pt-2 text-sm font-semibold text-amber-500 group-hover:text-amber-600">
+                  Learn more →
+                </span>
+              </Link>
             ))}
           </div>
         </div>

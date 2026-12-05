@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
   sitemap.xml — codeanew
-  Generated: Tue, 27 Oct 2026 00:43:15 GMT
-  Total URLs: 21
+  Generated: Sat, 05 Dec 2026 10:59:49 GMT
+  Total URLs: 32
 
   DO NOT edit manually — regenerate using:
   npm run sitemap
@@ -21,58 +21,128 @@
   <!-- Home — highest priority -->
   <url>
     <loc>https://codeanew.com/</loc>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <!-- Services — high value conversion page -->
   <url>
     <loc>https://codeanew.com/services</loc>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <!-- Blog listing — updates as posts are added -->
   <url>
     <loc>https://codeanew.com/blog</loc>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <!-- Contact — high conversion, stable content -->
   <url>
     <loc>https://codeanew.com/contact-us</loc>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <!-- Our Work listing — updates as projects are added -->
   <url>
     <loc>https://codeanew.com/our-work</loc>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <!-- About — team changes occasionally -->
   <url>
     <loc>https://codeanew.com/about</loc>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <!-- Our Process — stable, rarely changes -->
   <url>
     <loc>https://codeanew.com/our-process</loc>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
   <!-- Privacy — changes only when policy updates -->
   <url>
     <loc>https://codeanew.com/privacy</loc>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
+  </url>
+  <!-- Service: AI, ML & Automation -->
+  <url>
+    <loc>https://codeanew.com/services/ai-ml-automation</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Service: Business Digitization -->
+  <url>
+    <loc>https://codeanew.com/services/business-digitization</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Service: CRM & ERP Implementation -->
+  <url>
+    <loc>https://codeanew.com/services/crm-erp-implementation</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Service: Support & Maintenance -->
+  <url>
+    <loc>https://codeanew.com/services/support-maintenance</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Service: Web Development -->
+  <url>
+    <loc>https://codeanew.com/services/web-development</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Service: Mobile App Development -->
+  <url>
+    <loc>https://codeanew.com/services/mobile-app-development</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Service: E-commerce -->
+  <url>
+    <loc>https://codeanew.com/services/ecommerce</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Service: UI/UX Design -->
+  <url>
+    <loc>https://codeanew.com/services/ui-ux-design</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Service: Cloud Hosting & DevOps -->
+  <url>
+    <loc>https://codeanew.com/services/cloud-hosting-devops</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Service: Business Email Services -->
+  <url>
+    <loc>https://codeanew.com/services/business-email-services</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
 
   <!-- ═══════════════════════════════════ -->
@@ -116,9 +186,16 @@
   </url>
 
   <!-- ═══════════════════════════════════ -->
-  <!-- PROJECTS (8)                    -->
+  <!-- PROJECTS (9)                    -->
   <!-- ═══════════════════════════════════ -->
   
+  <!-- Project: inboxia -->
+  <url>
+    <loc>https://codeanew.com/our-work/inboxia</loc>
+    <lastmod>2026-10-28</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
   <!-- Project: bon-al-khaleej -->
   <url>
     <loc>https://codeanew.com/our-work/bon-al-khaleej</loc>

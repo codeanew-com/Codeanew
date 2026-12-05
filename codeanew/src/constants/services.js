@@ -22,21 +22,25 @@ export const pillars = [
 		services: [
 			{
 				icon: faMicrochip,
+				slug: "ai-ml-automation",
 				title: "AI, ML & Automation",
 				desc: "Practical AI and machine learning that save you time and help you make better decisions.",
 			},
       {
         icon: faArrowsRotate,
+				slug: "business-digitization",
 				title: "Business Digitization",
 				desc: "Replace manual processes with smart digital systems.",
 			},
 			{
         icon: faGears,
+				slug: "crm-erp-implementation",
 				title: "CRM & ERP Implementation",
 				desc: "The right system, configured for how you actually work.",
 			},
       {
         icon: faHeadset,
+        slug: "support-maintenance",
         title: "Support & Maintenance",
         desc: "We stay with you after launch — fixing issues, adding features, and keeping your systems running smoothly.",
       },
@@ -49,21 +53,25 @@ export const pillars = [
 		services: [
 			{
 				icon: faGlobe,
+				slug: "web-development",
 				title: "Web Development",
 				desc: "Fast, scalable web applications built for your business.",
 			},
 			{
 				icon: faMobileScreenButton,
+				slug: "mobile-app-development",
 				title: "Mobile App Development",
 				desc: "Native and cross-platform apps for iOS and Android.",
 			},
 			{
 				icon: faCartShopping,
+				slug: "ecommerce",
 				title: "E-commerce",
 				desc: "Online stores that convert visitors into customers.",
 			},
 			{
 				icon: faPenRuler,
+				slug: "ui-ux-design",
 				title: "UI/UX Design",
 				desc: "Interfaces people actually enjoy using.",
 			},
@@ -76,11 +84,13 @@ export const pillars = [
 		services: [
 			{
 				icon: faCloud,
+				slug: "cloud-hosting-devops",
 				title: "Cloud Hosting & DevOps",
 				desc: "Infrastructure that scales with your growth.",
 			},
 			{
 				icon: faEnvelope,
+				slug: "business-email-services",
 				title: "Business Email Services",
 				desc: "Microsoft Exchange and Google Workspace, done right.",
 			},
