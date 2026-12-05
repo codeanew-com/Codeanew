@@ -28,6 +28,14 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      - name: Generate sitemap
+        # Rebuilds public/sitemap.xml from Directus (blog posts + projects) and the service list.
+        # If Directus can't be reached, the deploy continues with the sitemap already in the repo.
+        run: npm run sitemap -w codeanew
+        continue-on-error: true
+        env:
+          VITE_DIRECTUS_URL: ${{ secrets.VITE_DIRECTUS_URL }}
+
       - name: Build
         run: npm run build -w codeanew
         env:
