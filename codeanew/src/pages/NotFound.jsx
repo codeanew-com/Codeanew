@@ -13,11 +13,11 @@ const NotFound = () => (
 				/>
 			</div>
 
-			<h1 className="text-[7rem] leading-none font-black text-gray-100 select-none -mt-2">
+			<h1 className="text-[7rem] leading-none font-black text-gray-300 select-none -mt-2 mb-4">
 				404
 			</h1>
 
-			<h2 className="text-2xl font-bold text-heading -mt-4 mb-4">
+			<h2 className="text-2xl font-bold text-heading mb-4">
 				Page Not Found
 			</h2>
 			<p className="text-muted leading-relaxed mb-10 text-base">

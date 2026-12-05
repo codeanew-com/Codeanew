@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from "react";
-import { useParams, Link, Navigate } from "react-router";
+import { useParams, Link } from "react-router";
+import NotFound from "./NotFound";
 import DOMPurify from "dompurify";
 import { marked } from "marked";
 import { getBlogPost, getBlogPosts } from "../api/services/blog";
@@ -130,7 +131,7 @@ const BlogPost = () => {
     </div>
   );
 
-  if (notFound) return <Navigate to="/blog" replace />;
+  if (notFound) return <NotFound />;
 
   return (
     <>
